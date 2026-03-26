@@ -31,8 +31,12 @@ export const navLinks = [
     title: "About",
   },
   {
-    id: "work",
-    title: "Work",
+    id: "education",
+    title: "Education",
+  },
+  {
+    id: "certificates",
+    title: "Certificates",
   },
   {
     id: "contact",
@@ -46,7 +50,7 @@ const services = [
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "Frontend Developer",
     icon: mobile,
   },
   {
@@ -54,7 +58,7 @@ const services = [
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "Problem Solver",
     icon: creator,
   },
 ];
@@ -73,16 +77,8 @@ const technologies = [
     icon: javascript,
   },
   {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
     name: "React JS",
     icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
   },
   {
     name: "Tailwind CSS",
@@ -104,110 +100,87 @@ const technologies = [
     name: "git",
     icon: git,
   },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
 ];
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
+    title: "Bachelor of Technology - CSE",
+    company_name: "Lovely Professional University",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "Aug 2023 - 2027",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Currently pursuing B.Tech in Computer Science and Engineering.",
+      "Learning Data Structures & Algorithms, OOPs, Operating System (OS), Networks, Database (DBMS).",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
+    title: "Intermediate",
+    company_name: "G.D College",
     icon: tesla,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "Apr 2019 - Mar 2021",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Completed higher secondary education.",
+      "Achieved a percentage of 72.2%.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
+    title: "Matriculation",
+    company_name: "R.S.A.S High School",
     icon: shopify,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: "Apr 2018 - Mar 2019",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Completed secondary education.",
+      "Achieved a percentage of 84.2%.",
     ],
   },
 ];
 
-const testimonials = [
+const certificates = [
   {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+    name: "Introduction to Front-End Development",
+    issuer: "Coursera",
+    date: "Feb 2026",
+    image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg",
+    link: "https://drive.google.com/open?id=1h6FGevW97CAD3W1-VJrN5_9uasu0iR3-&authuser=0",
   },
   {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
+    name: "Cloud Computing",
+    issuer: "NPTEL",
+    date: "Sep 2025 - Nov 2025",
+    image: "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/NPTEL_logo.png/220px-NPTEL_logo.png",
+    link: "https://drive.google.com/file/d/17PmpddGuvF0IDzE4D2stFkTOlJyPAlix/view",
   },
   {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+    name: "Fundamental of Network Communication",
+    issuer: "Coursera",
+    date: "Oct 2024 - Nov 2024",
+    image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg",
+    link: "https://drive.google.com/file/d/1TKeVW2gSo3ezgP-Zep5_rZkb1rd6Hbek/view",
+  },
+  {
+    name: "Computer Networking",
+    issuer: "Coursera",
+    date: "Aug 2024 - Oct 2024",
+    image: "https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg",
+    link: "https://drive.google.com/open?id=1r_6-f-YB5LyEPltTdAu3kfSFPYipzt0o&authuser=0",
   },
 ];
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "Personal Portfolio",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Designed and developed a fully responsive personal portfolio website with optimized performance across desktop, tablet, and mobile devices. Implemented modern front-end architecture using React/Next.js and tailwind css.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "css",
         color: "green-text-gradient",
       },
       {
@@ -215,51 +188,51 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/",
+    image: "/portfolio.png",
+    source_code_link: "https://github.com/shivamsahab",
   },
   {
-    name: "Job IT",
+    name: "AI-Powered Consumption Tracker",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Created an AI-enhanced water and electricity tracking application allowing users to log consumption, view interactive dashboards, and monitor usage trends. Implemented secure user authentication and dynamic charts.",
     tags: [
       {
-        name: "react",
+        name: "javascript",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "chartjs",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "react",
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
-    source_code_link: "https://github.com/",
+    image: "/tracker.png",
+    source_code_link: "https://scw.ai/product/energy-tracker/",
   },
   {
-    name: "Trip Guide",
+    name: "Forest Wildlife Dashboard",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Developed an interactive dashboard to monitor and visualize wildlife data, enabling real-time tracking of forest biodiversity and environmental patterns. Built responsive UI components using HTML, CSS, and Javascript.",
     tags: [
       {
-        name: "nextjs",
+        name: "html",
         color: "blue-text-gradient",
-      },
-      {
-        name: "supabase",
-        color: "green-text-gradient",
       },
       {
         name: "css",
+        color: "green-text-gradient",
+      },
+      {
+        name: "javascript",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: "/wildlife.png",
+    source_code_link: "https://forestdeclaration.org/fresh-look-forest-declaration-dashboard/",
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { services, technologies, experiences, certificates, projects };

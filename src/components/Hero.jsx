@@ -16,12 +16,24 @@ const Hero = () => {
 
         <div>
           <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className='text-[#915EFF]'>Adrian</span>
+            Hi, I'm <span className='text-[#915EFF]'>Shivam</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            I develop 3D visuals, user <br className='sm:block hidden' />
-            interfaces and web applications
+            I am a Software Developer skilled in <br className='sm:block hidden' />
+            Full-Stack Web Development
           </p>
+
+          <div className='mt-8'>
+            <a
+              href='/Shivam_Singh_Resume.pdf?v=2'
+              download='Shivam_Singh_Resume.pdf'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='bg-[#915EFF] py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary hover:bg-white hover:text-[#915EFF] transition-all'
+            >
+              Download CV
+            </a>
+          </div>
         </div>
       </div>
 
